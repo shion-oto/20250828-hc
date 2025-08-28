@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>セサミストリートへようこそ！</title>
+    <meta name="description" content="セサミストリートカフェ
+    ">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>
+            <img src="img/picture_pc_84f68d09c64ce7f67e4eb231e173b902.webp" alt="ロゴ：MdN DIVE"> 
+        </h1>
+    </header>
+
+    <main>
+        <div class="mv-area">
+            <img src="img/ss_banner_main.jpg" alt="この夏最後のキャンペーン！最短5日でダイバーデビュー！">
+        </div>
+
+        <section>
+            <div class="section-inner">
+                <h2>セサミストリートへようこそ！</h2>
+                <p>『セサミストリート』の世界が広がるセサミストリートマーケットには、ワクワクと発見がいっぱい。<br>楽しくておいしいカフェ、素敵なアイテムと出会えるストア、一緒に取り組めるワークショップ…<br>さぁ、マーケットへおいでよ！みんなで楽しもう！きっと今日も素敵な日になるよ。</p>
+            </div>
+        </section>
+        <section>
+            <div class="section-inner">
+                <h2>よくある質問</h2>
+                <ul>
+                    <li>ご予約は不要です！</li>
+                    <li>乳幼児と一緒に来店しても楽しめます！</li>
+                    <li>入場制限は混雑によって制限させていただくことも。</li>
+                    <li>店内の撮影は他のお客様が映らなければ！</li>
+                </ul>
+
+                <table>
+                    <tr>
+                        <th>エルモ</th>
+                        <td>好きなもの：踊ることや歌うこと</td>
+                    </tr>
+                    <tr>
+                        <th>クッキーモンスター</th>
+                        <td>好きなもの：クッキー！</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+        <section>
+            <div class="section-inner">
+                <h2>申し込みフォーム</h2>
+                <from action="program.php" method="post">
+                    <dl>
+                        <dt><label for="user-name">氏名</label></dt>
+                        <dd><input name="user-name" id="user-name"></dd>
+
+                        <dt><label for="user-email">メールアドレス</label></dt>
+                        <dd><input name="user-email" id="user-email"></dd>
+
+                        <dt>未成年    </dt>
+                        <dd>
+                            <input type="radio" name="swim" value="はい" id="swim-yes"><label for="seim-yes">はい</label>
+                            <input type="radio" name="swim" value="いいえ" id="swim-no"><label for="swim-no">いいえ</label>
+                        </dd>
+                    </dl>
+
+                    <div class="from-submit">
+                        <button name="submit" id="submit" type="submit">申し込む</button>
+                    </div>
+                </from>
+            </div>
+        </section>
+
+        <div class="from-img-area"></div>
+        <img src="img/image.webp" alt="写真 : サンゴ礁と熱帯魚">
+    </main>
+
+    <footer>
+        <address>東京都豊島区東池袋3-1<br>
+            サンシャインシティ専門店街<br>
+            アルパ1階</address>
+
+        <small>&copy;   2023 Sesame Workshop. All rights reserved.</small>
+    </footer>
+</body>
+
+</html>
